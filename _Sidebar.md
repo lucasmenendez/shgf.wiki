@@ -1,0 +1,8 @@
+* [Home](https://github.com/lucasmenendez/shgf/wiki)
+  * [Reference](https://github.com/lucasmenendez/shgf/wiki#technical-reference)
+  * [Installation](https://github.com/lucasmenendez/shgf/wiki#module-installation)
+  * [Documentation](https://github.com/lucasmenendez/shgf/wiki#documentation)
+    * [Server](https://github.com/lucasmenendez/shgf/wiki/SHGF-Documentation:-Server)
+    * [Routes](https://github.com/lucasmenendez/shgf/wiki/SHGF-Documentation:-Routes)
+    * [Handlers](https://github.com/lucasmenendez/shgf/wiki/SHGF-Documentation:-Handlers)
+    * [Forms](https://github.com/lucasmenendez/shgf/wiki/SHGF-Documentation:-Forms)
