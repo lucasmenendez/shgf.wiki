@@ -31,3 +31,6 @@ import "github.com/lucasmenendez/shgf"
    2. [Middleware Handler](https://github.com/lucasmenendez/shgf/wiki/Handlers#middleware-handler)
 4. [Forms](https://github.com/lucasmenendez/shgf/wiki/Forms)
    1. [Parsing forms](https://github.com/lucasmenendez/shgf/wiki/Forms#parsing-forms)
+5. [Static Files](https://github.com/lucasmenendez/shgf/wiki/StaticFiles)
+   1. [Serving a folder](https://github.com/lucasmenendez/shgf/wiki/StaticFiles#serving-a-folder)
+   2. [Serving a file](https://github.com/lucasmenendez/shgf/wiki/StaticFiles#serving-a-file)
