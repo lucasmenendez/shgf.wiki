@@ -6,3 +6,4 @@
     * [Routes](https://github.com/lucasmenendez/shgf/wiki/Routes)
     * [Handlers](https://github.com/lucasmenendez/shgf/wiki/Handlers)
     * [Forms](https://github.com/lucasmenendez/shgf/wiki/Forms)
+    * [Static Files](https://github.com/lucasmenendez/shgf/wiki/StaticFiles)
